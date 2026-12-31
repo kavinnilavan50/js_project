@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recipe Finder</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Recipe Finder</h1>
+<nav><button data-tab="explore">Explore</button><button data-tab="fridge">What’s in my fridge?</button><button data-tab="plan">Meal plan</button><button data-tab="favs">Favourites</button></nav></header>
+<main><p id="offline" hidden>Offline samples: the recipe service can’t be reached.</p><p id="status" role="status"></p>
+<section id="explore">
+<form id="search"><select id="mode" aria-label="Search by"><option value="s">Dish name</option><option value="i">Main ingredient</option></select><input id="q" aria-label="Search text" placeholder="e.g. chicken"><button>Search</button><button type="button" data-random>Surprise me</button></form>
+<div class="row"><select id="cat" aria-label="Category"><option value="">All categories</option></select><select id="area" aria-label="Cuisine"><option value="">All cuisines</option></select><label><input type="checkbox" id="veg"> Vegetarian</label><input type="number" id="time" min="1" placeholder="Max minutes" aria-label="Maximum minutes"><select id="sort" aria-label="Sort"><option value="name">Sort by name</option><option value="pop">Most viewed by you</option></select></div>
+<div class="grid" id="results"></div><button id="more" hidden>Show more</button></section>
+<section id="fridge"><form id="add"><input id="ing" aria-label="Ingredient" placeholder="Add an ingredient, or several with commas"><button>Add</button></form><div class="row" id="chips"></div><div class="grid" id="matches"></div></section>
+<section id="plan"><div id="week"></div><h2>Shopping list</h2><div class="row"><button id="copy">Copy list</button><button id="print">Print list</button></div><div id="shop"></div></section>
+<section id="favs"><h2>Favourites</h2><div class="grid" id="favList"></div><h2>Recently viewed</h2><div class="grid" id="recent"></div></section>
+</main>
+<dialog id="dlg"><button data-close>Close</button><div id="body"></div></dialog>
+<script src="script.js"></script></body></html>
